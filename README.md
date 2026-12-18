@@ -10,6 +10,7 @@ Most hunts end like that: a fix upstream and a [write-up of how I found it](http
 
 **Other cracks, fixed upstream**
 
+- **Amazon VPC CNI** retried every 5s when the subnet ran out of prefixes → [back off failed IP allocations](https://github.com/aws/amazon-vpc-cni-k8s/pull/3944)
 - **gVisor**: a wedged sandbox kept the shim lock forever → [30s deadlines on Kill, Stats, Status](https://github.com/google/gvisor/pull/14549)
 - **gVisor**: a missed systrap interrupt blocked teardown → [only the stuck subprocess dies](https://github.com/google/gvisor/pull/14201)
 - **gVisor**: a random memory gap put the spinning queue on a thread stack → [the queue moves with the gap](https://github.com/google/gvisor/pull/15573)
